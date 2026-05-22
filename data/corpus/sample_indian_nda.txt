@@ -1,0 +1,9 @@
+Clause 1: Confidential Information means all information disclosed by either party, including business plans, customer data, and financial statements. Confidential Information does not include information that is publicly available or independently developed.
+
+Clause 2: The receiving party shall maintain confidentiality for a period of 3 years from the date of disclosure.
+
+Clause 3: Non-compete: The employee shall not engage in any business similar to the company's business within India for a period of 2 years after termination.
+
+Clause 4: Indemnification: The party shall indemnify and hold harmless the other party from any losses arising from breach of this agreement, including reasonable attorney fees.
+
+Clause 5: Governing Law: This agreement shall be governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of courts in Mumbai.
