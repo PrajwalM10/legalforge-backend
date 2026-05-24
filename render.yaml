@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: legalforge-backend
+    runtime: python
+    repo: https://github.com/PrajwalM10/legalforge-backend
+    plan: free
+    buildCommand: |
+      pip install -r requirements.txt
+      python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --log-level debug
+    envVars:
+      - key: HF_TOKEN
+        sync: false
